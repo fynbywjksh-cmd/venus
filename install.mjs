@@ -12,7 +12,7 @@ export const forget = () => localStorage.removeItem(SPOT);
 // ---------- talking to GitHub ----------
 // kind: "offline" (nothing came back), "key" (the key was refused), "moved" (the file there is not the one we started from), "wait" (too many saves), "other"
 export class Trouble extends Error { constructor(kind, words, wait = 0) { super(words); this.kind = kind; this.wait = wait; } }
-export async function ask(key, path, { method = "GET", body, raw = false, limit = 45000 } = {}) {
+export async function ask(key, path, { method = "GET", body, raw = false, limit = 20000 } = {}) {
   let r, out;
   try {
     r = await fetch(API + path, { method, cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(limit), body: body ? JSON.stringify(body) : undefined,
