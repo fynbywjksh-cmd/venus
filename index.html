@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Venus">
+<meta name="theme-color" content="#ffffff">
+<title>Venus</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="start.css">
+<script type="module" src="start.js"></script>
+</head>
+<body>
+<main>
+  <img src="icon-180.png" width="72" height="72" alt="">
+  <h1>Venus</h1>
+
+  <ol id="steps" hidden>
+    <li><b>Make your key.</b> It opens your private copy and nothing else.
+      <a class="go" id="make1" target="_blank" rel="noreferrer">Open GitHub's key page</a>
+      <small>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick your private copy. Then tap <b>Generate token</b> and copy the key.</small></li>
+    <li><b>Come back here and put Venus on your Home Screen.</b> Tap Share, then <b>Add to Home Screen</b>.</li>
+    <li><b>Open Venus from the Home Screen</b> and paste the key there.</li>
+  </ol>
+
+  <form id="ask" hidden>
+    <label for="key">Paste your key</label>
+    <input id="key" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <button class="go" id="open">Open Venus</button>
+    <a id="make2" target="_blank" rel="noreferrer">Make a key</a>
+  </form>
+
+  <p id="say" role="status"></p>
+</main>
+</body>
+</html>
