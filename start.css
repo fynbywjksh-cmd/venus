@@ -5,6 +5,7 @@ body { background: #ffffff; color: #1f2933; font: 17px/1.45 -apple-system, "Sego
 main { max-width: 430px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 44px) 24px calc(env(safe-area-inset-bottom) + 32px); }
 img { display: block; border-radius: 16px; }
 h1 { font: 600 28px/1.2 Georgia, serif; margin: 14px 0 22px; }
+.note { background: #dfe9f8; border-radius: 10px; padding: 14px 16px; margin-bottom: 24px; font-size: 15px; }
 ol { list-style: none; counter-reset: s; }
 li { position: relative; padding: 0 0 24px 40px; counter-increment: s; }
 li:before { content: counter(s); position: absolute; left: 0; top: 0; width: 27px; height: 27px; border-radius: 50%; background: #dfe9f8; color: #2f6fdb; font-weight: 600; font-size: 15px; line-height: 27px; text-align: center; }

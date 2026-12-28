@@ -1,6 +1,6 @@
 // Lets Venus start without a signal: answers the page's requests for its own files from what is kept on the phone.
 // It never touches GitHub's answers or the documents, and never opens the phone's database (a second user of it can make saving hang on iPhones older than 27).
-const SHELL = "venus-shell-2", NOW = "venus-current";                  // a changed start page needs a new number here
+const SHELL = "venus-shell-3", NOW = "venus-current";                  // a changed start page needs a new number here
 const NEEDED = ["./", "start.css", "start.js", "install.mjs"], NICE = ["manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];      // a missing icon must not keep Venus from starting
 const HOME = self.registration.scope;
 
